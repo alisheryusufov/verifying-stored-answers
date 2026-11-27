@@ -1,11 +1,12 @@
 # Verifying Stored Answers After Source Corrections
 
-This repository contains the code, data and results for two studies of stored answers after a publisher corrects its figures. The UK study tests which current and historical trade balances a checker must inspect. The US study tests whether replaying an employment projection can reproduce the same error as the store it checks.
+This repository contains the code, data and results for studies of stored answers after a publisher corrects its figures. The UK study tests which current and historical trade balances a checker must inspect. The US study tests whether replaying an employment projection can reproduce the same error as the store it checks.
 
 | Read or download | Contents |
 |---|---|
 | [UK trade revisions](studies/uk-trade-revisions/) | Protocol, input records and checker code for four Office for National Statistics corrections. |
 | [US employment projections](studies/us-employment-projections/) | Protocol, input records, checker and scorer for the Bureau of Labor Statistics occupation study. |
+| [Validation studies](studies/validation/) | Paired BLS hours-worked reads, dependency-limited replay and prespecified ONS release comparisons. [Download the validation ZIP](verification-studies.zip). |
 | [Figures (PDF)](figures/study-figures.pdf) | All three figures on one page. The archive includes the plotting code and underlying values. |
 | [Results tables](tables/) | Six CSV exports with a guide to the fields, units and examples. |
 | [Replication package (ZIP)](ReAM-replication.zip) | Experimental code, publisher data, recorded field-level decisions, and figure and table scripts. |

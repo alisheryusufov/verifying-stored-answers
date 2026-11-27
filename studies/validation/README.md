@@ -1,0 +1,18 @@
+# Verification studies
+
+[Download the replication ZIP](../../verification-studies.zip) to inspect the individual predictions, original publisher cells, scope definitions, source code, frozen reader and recorded outcomes. It contains the materials required to rerun each study. The commands below run from the extracted folder.
+
+```sh
+python reproduce.py verify
+python reproduce.py bls --out rebuilt-hours
+```
+
+| Evidence | What it measures |
+|---|---|
+| [BLS hours-worked pairs](bls-hours-worked-pairs.csv) | In one correction, selective and full replay agreed on all 85 quarter–seed pairs. Both differed from the published one-decimal value on 48. |
+| [Replay work](replay-work.csv) and [decisions](replay-decisions.csv) | Matched full, whole-edition, dependency-limited and integer references across four UK correction notices. The same 16 saved repair candidates appear across scopes. |
+| [Scheduled trade revision](scheduled-trade-audit.json) | Checking 30 of 150 current fields found six stale annuals. The audit reports the cost of discovering edits and independently checks both editions' publisher cells. |
+| [Scheduled GDP revisions](scheduled-gdp-audit.json) | All three adjacent pairs of 2024 quarterly national accounts releases for YBHA, including the no-change pair. |
+| [Historical national accounts correction frame](historical-correction-frame.json) and [independently checked outcomes](historical-correction-audit.json) | Six publisher-labelled corrections. In July 2016, four corrected quarters passed while a stored annual value was £840 million high. Five queries found the sole wrong answer among 3,600 eligible fields across two editions. The other five notices changed no eligible quarters in their registered windows. |
+
+UK results use ONS data licensed under the Open Government Licence v3.0. US results use public BLS tables. The errors reported here are errors in the tested stores. [ONS terms](https://www.ons.gov.uk/help/terms-conditions) · [BLS correction notice](https://www.bls.gov/bls/errata/corrected-hours-worked-and-labor-productivity-for-labor-productivity-and-costs.htm)

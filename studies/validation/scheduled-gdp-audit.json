@@ -1,0 +1,51 @@
+{
+  "candidate_stores": 9,
+  "decisions": 36,
+  "independently_reconciled_annual_cells": 32,
+  "pairs": [
+    {
+      "pair": "v44-v45",
+      "edited_quarters": 0,
+      "extended": 0,
+      "wrong_years": [],
+      "flagged": [],
+      "fields_current": 40,
+      "extended_cold_bytes": 512,
+      "all_current_cold_bytes": 576
+    },
+    {
+      "pair": "v45-v46",
+      "edited_quarters": 32,
+      "extended": 40,
+      "wrong_years": [
+        "new/2020",
+        "new/2021",
+        "new/2022",
+        "new/2023"
+      ],
+      "flagged": [
+        "new/2020",
+        "new/2021",
+        "new/2022",
+        "new/2023"
+      ],
+      "fields_current": 40,
+      "extended_cold_bytes": 1088,
+      "all_current_cold_bytes": 576
+    },
+    {
+      "pair": "v46-v48",
+      "edited_quarters": 4,
+      "extended": 5,
+      "wrong_years": [
+        "new/2023"
+      ],
+      "flagged": [
+        "new/2023"
+      ],
+      "fields_current": 40,
+      "extended_cold_bytes": 584,
+      "all_current_cold_bytes": 576
+    }
+  ]
+}

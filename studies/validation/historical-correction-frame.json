@@ -1,0 +1,338 @@
+{
+  "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current",
+  "archive_sha256": "d50f30e29186f7a0c5e8c981dd1611f6eab36aa189892677e49ef53b084de6fd",
+  "all_entries": 58,
+  "entries": [
+    {
+      "date": "2016-03-31T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 2,
+      "new": 3,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v2/qna.csv"
+    },
+    {
+      "date": "2016-04-01T15:30",
+      "reason": "Scheduled update/revision",
+      "old": 3,
+      "new": 4,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v3/qna.csv"
+    },
+    {
+      "date": "2016-04-28T11:55",
+      "reason": "Correction See correction An error has been identified in the time series dataset where growth series have been inadvertently published annually for a quarterly growth rate. The affected series are L64U, L64X, L652 and L655 and the annual growth series have now been removed. We apologise for any inconvenience caused.",
+      "old": 4,
+      "new": 5,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v4/qna.csv"
+    },
+    {
+      "date": "2016-06-30T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 5,
+      "new": 6,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v5/qna.csv"
+    },
+    {
+      "date": "2016-07-01T12:33",
+      "reason": "Scheduled update/revision",
+      "old": 6,
+      "new": 7,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v6/qna.csv"
+    },
+    {
+      "date": "2016-07-28T12:00",
+      "reason": "Correction See correction A minor error was identified in table K1, in the Quarterly National Accounts Q1 2016 released at 9:30am on 30 June 2016. A processing error led to the publication of incorrect data for 2014 for series CAGD and CAED. These series have now been corrected, along with the associated growth rates (KH5C, KH5D, KH5E, KH5F, KH5G and KH5H) derived from these series. We apologise for any inconvenience.",
+      "old": 7,
+      "new": 8,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v7/qna.csv"
+    },
+    {
+      "date": "2016-09-30T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 8,
+      "new": 9,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v8/qna.csv"
+    },
+    {
+      "date": "2016-12-23T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 9,
+      "new": 10,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v9/qna.csv"
+    },
+    {
+      "date": "2017-03-31T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 10,
+      "new": 11,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v10/qna.csv"
+    },
+    {
+      "date": "2017-06-30T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 11,
+      "new": 12,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v11/qna.csv"
+    },
+    {
+      "date": "2017-09-29T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 12,
+      "new": 13,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v12/qna.csv"
+    },
+    {
+      "date": "2017-12-22T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 13,
+      "new": 14,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v13/qna.csv"
+    },
+    {
+      "date": "2018-03-29T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 14,
+      "new": 15,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v14/qna.csv"
+    },
+    {
+      "date": "2018-03-29T15:09",
+      "reason": "Correction See correction A small error occurred in the UK quarterly national accounts: October to December 2017 excel reference tables and associated time series due to a processing error. The error impacted 1997 growth rates in Table B1, and did not impact on any GDP growth rates quoted in the bulletin. This index series has now been corrected and ONS apologises for any inconvenience this may have caused. You can see all previous versions of this data on the previous versions page.",
+      "old": 15,
+      "new": 16,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v15/qna.csv"
+    },
+    {
+      "date": "2018-06-29T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 16,
+      "new": 17,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v16/qna.csv"
+    },
+    {
+      "date": "2018-07-05T13:10",
+      "reason": "Correction See correction ONS identified that the index values and growth rates for the Business Services and Finance sector within the Quarterly National Accounts publication were incorrect. These have now been amended. This correction affects tables B1, R, AA and AE and section 5 of the statistical bulletin. The error did not impact any top-level data, so there is no impact on either GDP or Index of Services. ONS apologises for any inconvenience this may have caused.",
+      "old": 17,
+      "new": 18,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v17/qna.csv"
+    },
+    {
+      "date": "2018-09-28T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 18,
+      "new": 19,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v18/qna.csv"
+    },
+    {
+      "date": "2018-10-22T13:50",
+      "reason": "Correction See correction ONS identified a processing error that caused Households Individual consumption expenditure (ABJQ) to be incorrect in the quarterly, current price, seasonally adjusted data for 1985 Q1 to 1986 Q4 published in table C1. A related issue was also identified in tables E1 and E2 for Household final consumption expenditure by purpose for 1985 Q1 to 1996 Q4. The affected series were all current price, seasonally adjusted, quarterly data. We have corrected these errors. The affected growth rates have also been corrected. You can see all previous versions of this data on the previous versions page. We apologise for any inconvenience.",
+      "old": 19,
+      "new": 20,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v19/qna.csv"
+    },
+    {
+      "date": "2018-12-21T08:21",
+      "reason": "Scheduled update/revision",
+      "old": 20,
+      "new": 21,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v20/qna.csv"
+    },
+    {
+      "date": "2019-03-29T07:43",
+      "reason": "Scheduled update/revision",
+      "old": 21,
+      "new": 22,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v21/qna.csv"
+    },
+    {
+      "date": "2019-06-28T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 22,
+      "new": 23,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v22/qna.csv"
+    },
+    {
+      "date": "2019-09-30T09:30",
+      "reason": "Scheduled update/revision",
+      "old": 23,
+      "new": 24,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v23/qna.csv"
+    },
+    {
+      "date": "2019-10-09T14:52",
+      "reason": "Correction See correction A processing error was discovered in the historic data (1990 to 1997) within the following outputs:- Table 1.1.6 of the United Kingdom Economic Accounts publication Tables AA, AE, B1 and B2 and GDP(O) low level aggregates of the Quarterly National Accounts publication The timeseries datasets associated with these publications This error affected the industry breakdown of Output GVA for these years, however, the totals were correct. Please note that top level estimates of GDP are unaffected by this error. This error has now been corrected. We apologise for any inconvenience caused.",
+      "old": 24,
+      "new": 25,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v24/qna.csv"
+    },
+    {
+      "date": "2019-12-20T07:41",
+      "reason": "Scheduled update/revision",
+      "old": 25,
+      "new": 26,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v25/qna.csv"
+    },
+    {
+      "date": "2020-03-31T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 26,
+      "new": 27,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v26/qna.csv"
+    },
+    {
+      "date": "2020-06-30T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 27,
+      "new": 28,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v27/qna.csv"
+    },
+    {
+      "date": "2020-09-30T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 28,
+      "new": 29,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v28/qna.csv"
+    },
+    {
+      "date": "2020-10-27T15:59",
+      "reason": "Scheduled update/revision",
+      "old": 29,
+      "new": 30,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v29/qna.csv"
+    },
+    {
+      "date": "2020-12-22T06:10",
+      "reason": "Scheduled update/revision",
+      "old": 30,
+      "new": 31,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v30/qna.csv"
+    },
+    {
+      "date": "2021-03-31T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 31,
+      "new": 32,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v31/qna.csv"
+    },
+    {
+      "date": "2021-06-30T06:16",
+      "reason": "Scheduled update/revision",
+      "old": 32,
+      "new": 33,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v32/qna.csv"
+    },
+    {
+      "date": "2021-09-30T06:08",
+      "reason": "Scheduled update/revision",
+      "old": 33,
+      "new": 34,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v33/qna.csv"
+    },
+    {
+      "date": "2021-12-22T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 34,
+      "new": 35,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v34/qna.csv"
+    },
+    {
+      "date": "2022-03-31T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 35,
+      "new": 36,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v35/qna.csv"
+    },
+    {
+      "date": "2022-06-30T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 36,
+      "new": 37,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v36/qna.csv"
+    },
+    {
+      "date": "2022-09-30T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 37,
+      "new": 38,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v37/qna.csv"
+    },
+    {
+      "date": "2022-12-22T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 38,
+      "new": 39,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v38/qna.csv"
+    },
+    {
+      "date": "2023-03-31T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 39,
+      "new": 40,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v39/qna.csv"
+    },
+    {
+      "date": "2023-06-30T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 40,
+      "new": 41,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v40/qna.csv"
+    },
+    {
+      "date": "2023-09-29T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 41,
+      "new": 42,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v41/qna.csv"
+    },
+    {
+      "date": "2023-12-22T07:00",
+      "reason": "Scheduled update/revision",
+      "old": 42,
+      "new": 43,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v42/qna.csv"
+    }
+  ],
+  "nonroutine": [
+    {
+      "date": "2016-04-28T11:55",
+      "reason": "Correction See correction An error has been identified in the time series dataset where growth series have been inadvertently published annually for a quarterly growth rate. The affected series are L64U, L64X, L652 and L655 and the annual growth series have now been removed. We apologise for any inconvenience caused.",
+      "old": 4,
+      "new": 5,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v4/qna.csv"
+    },
+    {
+      "date": "2016-07-28T12:00",
+      "reason": "Correction See correction A minor error was identified in table K1, in the Quarterly National Accounts Q1 2016 released at 9:30am on 30 June 2016. A processing error led to the publication of incorrect data for 2014 for series CAGD and CAED. These series have now been corrected, along with the associated growth rates (KH5C, KH5D, KH5E, KH5F, KH5G and KH5H) derived from these series. We apologise for any inconvenience.",
+      "old": 7,
+      "new": 8,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v7/qna.csv"
+    },
+    {
+      "date": "2018-03-29T15:09",
+      "reason": "Correction See correction A small error occurred in the UK quarterly national accounts: October to December 2017 excel reference tables and associated time series due to a processing error. The error impacted 1997 growth rates in Table B1, and did not impact on any GDP growth rates quoted in the bulletin. This index series has now been corrected and ONS apologises for any inconvenience this may have caused. You can see all previous versions of this data on the previous versions page.",
+      "old": 15,
+      "new": 16,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v15/qna.csv"
+    },
+    {
+      "date": "2018-07-05T13:10",
+      "reason": "Correction See correction ONS identified that the index values and growth rates for the Business Services and Finance sector within the Quarterly National Accounts publication were incorrect. These have now been amended. This correction affects tables B1, R, AA and AE and section 5 of the statistical bulletin. The error did not impact any top-level data, so there is no impact on either GDP or Index of Services. ONS apologises for any inconvenience this may have caused.",
+      "old": 17,
+      "new": 18,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v17/qna.csv"
+    },
+    {
+      "date": "2018-10-22T13:50",
+      "reason": "Correction See correction ONS identified a processing error that caused Households Individual consumption expenditure (ABJQ) to be incorrect in the quarterly, current price, seasonally adjusted data for 1985 Q1 to 1986 Q4 published in table C1. A related issue was also identified in tables E1 and E2 for Household final consumption expenditure by purpose for 1985 Q1 to 1996 Q4. The affected series were all current price, seasonally adjusted, quarterly data. We have corrected these errors. The affected growth rates have also been corrected. You can see all previous versions of this data on the previous versions page. We apologise for any inconvenience.",
+      "old": 19,
+      "new": 20,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v19/qna.csv"
+    },
+    {
+      "date": "2019-10-09T14:52",
+      "reason": "Correction See correction A processing error was discovered in the historic data (1990 to 1997) within the following outputs:- Table 1.1.6 of the United Kingdom Economic Accounts publication Tables AA, AE, B1 and B2 and GDP(O) low level aggregates of the Quarterly National Accounts publication The timeseries datasets associated with these publications This error affected the industry breakdown of Output GVA for these years, however, the totals were correct. Please note that top level estimates of GDP are unaffected by this error. This error has now been corrected. We apologise for any inconvenience caused.",
+      "old": 24,
+      "new": 25,
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v24/qna.csv"
+    }
+  ]
+}

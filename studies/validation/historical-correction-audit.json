@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2016-04-28",
+    "checked_native_fields": 2950,
+    "eligible": 59,
+    "changed_quarters": 0,
+    "all_series_years": 295,
+    "reconciled_series_years": 295,
+    "annual_mismatches": 0,
+    "missing_publisher_fields": 0,
+    "full_witness": false,
+    "reconciled_witness": false
+  },
+  {
+    "date": "2016-07-28",
+    "checked_native_fields": 3600,
+    "eligible": 72,
+    "changed_quarters": 4,
+    "all_series_years": 360,
+    "reconciled_series_years": 360,
+    "annual_mismatches": 0,
+    "missing_publisher_fields": 0,
+    "full_witness": true,
+    "reconciled_witness": true
+  },
+  {
+    "date": "2018-03-29",
+    "checked_native_fields": 1600,
+    "eligible": 32,
+    "changed_quarters": 0,
+    "all_series_years": 160,
+    "reconciled_series_years": 160,
+    "annual_mismatches": 0,
+    "missing_publisher_fields": 0,
+    "full_witness": false,
+    "reconciled_witness": false
+  },
+  {
+    "date": "2018-07-05",
+    "checked_native_fields": 1450,
+    "eligible": 29,
+    "changed_quarters": 0,
+    "all_series_years": 145,
+    "reconciled_series_years": 145,
+    "annual_mismatches": 0,
+    "missing_publisher_fields": 0,
+    "full_witness": false,
+    "reconciled_witness": false
+  },
+  {
+    "date": "2018-10-22",
+    "checked_native_fields": 1700,
+    "eligible": 34,
+    "changed_quarters": 0,
+    "all_series_years": 170,
+    "reconciled_series_years": 170,
+    "annual_mismatches": 0,
+    "missing_publisher_fields": 0,
+    "full_witness": false,
+    "reconciled_witness": false
+  },
+  {
+    "date": "2019-10-09",
+    "checked_native_fields": 2150,
+    "eligible": 43,
+    "changed_quarters": 0,
+    "all_series_years": 215,
+    "reconciled_series_years": 215,
+    "annual_mismatches": 0,
+    "missing_publisher_fields": 0,
+    "full_witness": false,
+    "reconciled_witness": false
+  }
+]
