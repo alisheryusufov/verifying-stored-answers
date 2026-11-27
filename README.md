@@ -6,8 +6,9 @@ This repository contains the code, data and results for studies of stored answer
 |---|---|
 | [UK trade revisions](studies/uk-trade-revisions/) | Protocol, input records and checker code for four Office for National Statistics corrections. |
 | [US employment projections](studies/us-employment-projections/) | Protocol, input records, checker and scorer for the Bureau of Labor Statistics occupation study. |
-| [Validation studies](studies/validation/) | Paired BLS hours-worked reads, dependency-limited replay and prespecified ONS release comparisons. [Download the validation ZIP](verification-studies.zip). |
-| [Figures (PDF)](figures/study-figures.pdf) | All three figures on one page. The archive includes the plotting code and underlying values. |
+| [Validation studies](studies/validation/) | Paired BLS hours-worked reads, dependency-limited replay and prespecified ONS release comparisons. [Study ZIP](verification-studies.zip) and [portable verifier update](portable-verifier.zip). |
+| [ONS publication incident](studies/publication-incident/) | Archived faulty publication, earlier cross-publication reference, later fix and field-level scoring. [Download the incident ZIP](publication-incident.zip). |
+| [Verification cost (PDF)](figures/verification-cost.pdf) | Current Figure 1: how many answers were inspected and how much work those checks required. [Earlier three-figure sheet](figures/study-figures.pdf). |
 | [Results tables](tables/) | Six CSV exports with a guide to the fields, units and examples. |
 | [Replication package (ZIP)](ReAM-replication.zip) | Experimental code, publisher data, recorded field-level decisions, and figure and table scripts. |
 | [Data sources](SOURCES.md) | The original correction notices and version histories from ONS and BLS. |

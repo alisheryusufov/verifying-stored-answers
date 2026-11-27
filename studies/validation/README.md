@@ -7,6 +7,18 @@ python reproduce.py verify
 python reproduce.py bls --out rebuilt-hours
 ```
 
+## Comparing reruns across machines
+
+Download the [original study ZIP](../../verification-studies.zip) and the [portable verifier update](../../portable-verifier.zip). Extract the update next to the original ZIP. From the directory containing `apply_update.py`, run the following command with paths to the original and new ZIPs.
+
+```sh
+python apply_update.py --base verification-studies.zip --out verification-studies-portable.zip
+```
+
+Extract the new ZIP. Use `python reproduce.py compare fresh --out rerun-fresh --report fresh-check.json` to check existing study outputs. The normal study command runs this check after rebuilding. Publication values, field identities, scopes, flags, decisions and work counts must agree. The diagnostic report records permitted raw numerical differences. Add `--exact` for a byte-for-byte test. The reconstructed ZIP includes the tolerance specification and tests.
+
+[Figure 1: cost of the scoped checks](../../figures/verification-cost.pdf) · [Figure data](figure-source/verification-coverage.json) · [Plotting script](figure-source/verification_coverage.py)
+
 | Evidence | What it measures |
 |---|---|
 | [BLS hours-worked pairs](bls-hours-worked-pairs.csv) | In one correction, selective and full replay agreed on all 85 quarter–seed pairs. Both differed from the published one-decimal value on 48. |

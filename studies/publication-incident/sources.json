@@ -1,0 +1,93 @@
+[
+  {
+    "family": "qna",
+    "version": 45,
+    "file": "raw/qna-v45.csv",
+    "active_from": "28 June 2024 07:00",
+    "retired": "30 September 2024 07:00",
+    "reason_for_replacement": "Scheduled update/revision",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v45/qna.csv",
+    "archive_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current",
+    "archive_sha256": "d50f30e29186f7a0c5e8c981dd1611f6eab36aa189892677e49ef53b084de6fd",
+    "bytes": 2099736,
+    "sha256": "d013251866b77a960eb21c5dc254a3c7e19d4d730c2affe8d13a8e5e437bb2d1"
+  },
+  {
+    "family": "qna",
+    "version": 46,
+    "file": "raw/qna-v46.csv",
+    "active_from": "30 September 2024 07:00",
+    "retired": "3 October 2024 13:01",
+    "reason_for_replacement": "Correction See correction We have corrected an error that meant that low level trade data within this output was not updated for the period 2020Q1-2022Q4 for CP data and the period 1997Q1-2022Q4 for CVM data. This does not impact on the total trade aggregate series and has no impact on total GDP. This was due to a manual error and we apologise for any inconvenience caused.",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v46/qna.csv",
+    "archive_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current",
+    "archive_sha256": "d50f30e29186f7a0c5e8c981dd1611f6eab36aa189892677e49ef53b084de6fd",
+    "bytes": 2113754,
+    "sha256": "d4d9b353a5da304565f53b3d5dae7ea1f27af0def48e77c19348275ff5ff95b5"
+  },
+  {
+    "family": "qna",
+    "version": 47,
+    "file": "raw/qna-v47.csv",
+    "active_from": "3 October 2024 13:01",
+    "retired": "23 December 2024 07:00",
+    "reason_for_replacement": "Scheduled update/revision",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current/previous/v47/qna.csv",
+    "archive_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/quarterlynationalaccounts/current",
+    "archive_sha256": "d50f30e29186f7a0c5e8c981dd1611f6eab36aa189892677e49ef53b084de6fd",
+    "bytes": 2114945,
+    "sha256": "ddeeda89938cf44813781282fcd0e7367d28dd863db8a985206e3093b27ffe80"
+  },
+  {
+    "family": "breakdown",
+    "version": 4,
+    "file": "raw/breakdown-v4.xlsx",
+    "active_from": "28 June 2024 07:00",
+    "retired": "30 September 2024 07:00",
+    "reason_for_replacement": "Scheduled update/revision",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v4/additionaltradetablesforgdppublication.xlsx",
+    "archive_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current",
+    "archive_sha256": "a697b6b080dc27c8af1a5a24621e0041fd8e5aefcf48b6bfe5166db4318162b5",
+    "bytes": 276200,
+    "sha256": "d0e6f1766bcf8095e8d103372ec508bf24dd0bc645103e6b218c94b1593b2db1"
+  },
+  {
+    "family": "breakdown",
+    "version": 5,
+    "file": "raw/breakdown-v5.xlsx",
+    "active_from": "30 September 2024 07:00",
+    "retired": "1 October 2024 09:10",
+    "reason_for_replacement": "Correction See correction We have corrected an error that meant that data within this output were not updated for the period 2020 Q1 to 2022 Q4 for current price (CP) data and the period 1997 Q1 to 2022 Q4 for chained volume measure (CVM) data. This was because of a manual error. We apologise for any inconvenience caused.",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v5/additionaltradetablesforgdppublicationcopy1.xlsx",
+    "archive_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current",
+    "archive_sha256": "a697b6b080dc27c8af1a5a24621e0041fd8e5aefcf48b6bfe5166db4318162b5",
+    "bytes": 278982,
+    "sha256": "b55bf54cb55b44d2317de5d18e5904706755f9da1b3378f8053a64bc28d165aa"
+  },
+  {
+    "family": "breakdown",
+    "version": 6,
+    "file": "raw/breakdown-v6.xlsx",
+    "active_from": "1 October 2024 09:10",
+    "retired": "1 October 2024 15:51",
+    "reason_for_replacement": "Correction See correction We have corrected an error that meant that data within this output were not updated for the period 2020 Q1 to 2022 Q4 for current price (CP) data and the period 1997 Q1 to 2022 Q4 for chained volume measure (CVM) data. This was because of a manual error. We apologise for any inconvenience caused.",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v6/additionaltradetablesforgdppublication91.xlsx",
+    "archive_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current",
+    "archive_sha256": "a697b6b080dc27c8af1a5a24621e0041fd8e5aefcf48b6bfe5166db4318162b5",
+    "bytes": 276336,
+    "sha256": "7572af9a34a1d3f6734f7f1fbe586cd49c188124b43d03c11e2730ff30e147f7"
+  },
+  {
+    "family": "breakdown",
+    "version": 7,
+    "file": "raw/breakdown-v7.xlsx",
+    "active_from": "1 October 2024 15:51",
+    "retired": "23 December 2024 07:00",
+    "reason_for_replacement": "Scheduled update/revision",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v7/additionaltradetablesforgdppublication2.xlsx",
+    "archive_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current",
+    "archive_sha256": "a697b6b080dc27c8af1a5a24621e0041fd8e5aefcf48b6bfe5166db4318162b5",
+    "bytes": 275830,
+    "sha256": "902b5758e20729a909e065844f9163c16929b5d3b00e8a48059790864296e910"
+  }
+]
