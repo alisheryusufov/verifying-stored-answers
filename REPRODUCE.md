@@ -2,6 +2,8 @@
 
 ## Replication supplement
 
+Browse the [UK trade revisions](studies/uk-trade-revisions/) and [US employment projections](studies/us-employment-projections/) here. The commands below run from the extracted ZIP. They use the original experiment paths recorded in that archive.
+
 This package reproduces the six numerical tables and three figures and provides the code and evidence for the four-notice ONS edition experiment and the BLS occupational-projections experiment. The two experiments use public corrected values in constructed services. The reported errors are errors in those services.
 
 ### Inspect the published results

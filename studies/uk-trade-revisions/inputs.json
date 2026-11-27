@@ -1,0 +1,137 @@
+{
+  "schema": "ream-version-selection-inputs-v1",
+  "episodes": [
+    {
+      "episode": "ons-2019-us-services",
+      "source_run": "local-2c0a8dbb7728",
+      "source_receipt": "artifacts/blocksys-matched-v4/reproduction.json",
+      "source_receipt_sha256": "096ba8f9e3a027f0080384a3c2bf66766b72d94fe656a67c702d7dd55fcf2e9d",
+      "files": {
+        "predictions": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-03/output/primary/evaluation/predictions.json",
+          "sha256": "64938a1fedf414aced1205046a86129bf2aee4ff741ab809714c93645b8e5d8d",
+          "bytes": 5988
+        },
+        "matched_commit": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-03/output/primary/matched/matched-commit.json",
+          "sha256": "78c4e520cb66d026a170c9224f7a173bcb4baad2e117ae46bf6fd644a28b7be8",
+          "bytes": 176
+        },
+        "references": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-03/output/primary/matched/matched-decisions.json",
+          "sha256": "c53e618e09522ef45bc69ab39482620c91fae2aa5d18a30c5874e5916b835a74",
+          "bytes": 36606
+        },
+        "operands": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-03/output/primary/sources/ons-2019-us-services/operands.json",
+          "sha256": "39b852dc9eb91c04ec587bd5887dcb0bf23bcceabd2873d7d7b1ae6ca11053af",
+          "bytes": 1789
+        },
+        "publisher": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-03/output/primary/sources/ons-2019-us-services/publisher.json",
+          "sha256": "67134373b3c052f4b1e0a593d10843387e7078b29ba9425d565eeadc3882a3be",
+          "bytes": 1229
+        }
+      }
+    },
+    {
+      "episode": "ons-2017-services",
+      "source_run": "local-2c0a8dbb7728",
+      "source_receipt": "artifacts/blocksys-matched-v4/reproduction.json",
+      "source_receipt_sha256": "096ba8f9e3a027f0080384a3c2bf66766b72d94fe656a67c702d7dd55fcf2e9d",
+      "files": {
+        "predictions": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-03/output/transfer/evaluation/predictions.json",
+          "sha256": "04d487946502c31c0edf539fab3366b2675557a48928db027d9c82a5a048ec88",
+          "bytes": 84593
+        },
+        "matched_commit": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-03/output/transfer/matched/matched-commit.json",
+          "sha256": "433ef3d1155d700d56444578c48ca41c205301946d80b491333f594f2f92cbab",
+          "bytes": 176
+        },
+        "references": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-03/output/transfer/matched/matched-decisions.json",
+          "sha256": "d683e3660957151e39e37cf06adb11297b635c3ebcd8a52b9e58e3adf382ddca",
+          "bytes": 244221
+        },
+        "operands": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-03/output/transfer/sources/ons-2017-services/operands.json",
+          "sha256": "d02d1e769afd57ba5fa160364e117a0080ffc263326304aa2fefa739634af261",
+          "bytes": 27973
+        },
+        "publisher": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-03/output/transfer/sources/ons-2017-services/publisher.json",
+          "sha256": "62696e5bdb1e334569411b5c89ea23a65537b427ef45c16b74cacedb602eed40",
+          "bytes": 10743
+        }
+      }
+    },
+    {
+      "episode": "ons-2024-breakdown",
+      "source_run": "local-75bba14866dd",
+      "source_receipt": "artifacts/blocksys-matched-v4/ons-2024-breakdown-reproduction.json",
+      "source_receipt_sha256": "312aa31426324f1920f18ed1513f5b50578e6975af26c83c12663a2ca3bbd28a",
+      "files": {
+        "predictions": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-07/output/ons-2024-breakdown/evaluation/predictions.json",
+          "sha256": "0662e81558a729eb07da546c90e8145ef7a9f8dbacd9a0308117cbbde3950312",
+          "bytes": 1956796
+        },
+        "matched_commit": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-07/output/ons-2024-breakdown/matched/matched-commit.json",
+          "sha256": "0068ceeb7ccd55bbb61f4b7b1a1d9e7e88b22960636476a28966870aa710dd72",
+          "bytes": 176
+        },
+        "references": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-07/output/ons-2024-breakdown/matched/matched-decisions.json",
+          "sha256": "3c3d9f909ed07bc020d86f5c3d27a71d0aec81728269b0353e9a49b946f7668d",
+          "bytes": 5515375
+        },
+        "operands": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-07/output/ons-2024-breakdown/sources/ons-2024-breakdown/operands.json",
+          "sha256": "41b0ee5e2e5ed1fb01ef5d66b2514e4802bdedca7475d3dc42aaf79279dcb838",
+          "bytes": 325931
+        },
+        "publisher": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-07/output/ons-2024-breakdown/sources/ons-2024-breakdown/publisher.json",
+          "sha256": "4afa1dcacad28a54ab383f735749874e2c15dfd5805118507c0a8492f5efe12e",
+          "bytes": 200427
+        }
+      }
+    },
+    {
+      "episode": "ons-2025-breakdown",
+      "source_run": "local-ba93d61d83b9",
+      "source_receipt": "artifacts/blocksys-matched-v4/ons-2025-breakdown-reproduction.json",
+      "source_receipt_sha256": "0c46dbeff4aad243ec8b2be91a677f677600ed918f4e69e205d0b6f68d431621",
+      "files": {
+        "predictions": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-06/output/ons-2025-breakdown/evaluation/predictions.json",
+          "sha256": "3255fd068fe2f0256f3db1fc4af85c9ab22993f814ece003ab84c6119a614c2d",
+          "bytes": 1465645
+        },
+        "matched_commit": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-06/output/ons-2025-breakdown/matched/matched-commit.json",
+          "sha256": "5913804258f4afe3811aad96c64fa386d808d4d14c35982af3bbd387428ba590",
+          "bytes": 176
+        },
+        "references": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-06/output/ons-2025-breakdown/matched/matched-decisions.json",
+          "sha256": "e37b5c9a19c32bbeb3068478bb1ffa461749a04b7bea964d548187599403e7ee",
+          "bytes": 3727709
+        },
+        "operands": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-06/output/ons-2025-breakdown/sources/ons-2025-breakdown/operands.json",
+          "sha256": "72cff7ef8021fe23b1a5f391664f2811d6f120c3f3d77bb9490d4385a3f54fba",
+          "bytes": 238982
+        },
+        "publisher": {
+          "path": "artifacts/blocksys-matched-v4/runs/attempt-06/output/ons-2025-breakdown/sources/ons-2025-breakdown/publisher.json",
+          "sha256": "c12c3a6860e22d7b2cd736bf563ae1af645441756d510fa11294ead51f528ed4",
+          "bytes": 152199
+        }
+      }
+    }
+  ]
+}

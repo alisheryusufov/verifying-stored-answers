@@ -1,14 +1,13 @@
 # Verifying Stored Answers After Source Corrections
 
-When a publisher corrects a number, a system that stores answers can still return an old value. This study uses UK trade statistics and US employment projections to ask which fields a checker needs to inspect and where its expected answers should come from.
+This repository contains the code, data and results for two studies of stored answers after a publisher corrects its figures. The UK study tests which current and historical trade balances a checker must inspect. The US study tests whether replaying an employment projection can reproduce the same error as the store it checks.
 
 | Read or download | Contents |
 |---|---|
-| [Paper (PDF)](paper/Verifying-Stored-Answers.pdf) | The 13-page manuscript, including the three figures and three tables. |
-| [Figures (PDF)](paper/Figures.pdf) | All three figures on one page. |
-| [Editable manuscript (ZIP)](paper/Manuscript-source.zip) | LaTeX, bibliography, editable figures, plot data and build instructions. |
+| [UK trade revisions](studies/uk-trade-revisions/) | Protocol, input records and checker code for four Office for National Statistics corrections. |
+| [US employment projections](studies/us-employment-projections/) | Protocol, input records, checker and scorer for the Bureau of Labor Statistics occupation study. |
+| [Figures (PDF)](figures/study-figures.pdf) | All three figures on one page. The archive includes the plotting code and underlying values. |
 | [Results tables](tables/) | Six CSV exports with a guide to the fields, units and examples. |
-| [ONS experiment](artifacts/blocksys-strong-evidence-v1/editions/) · [BLS experiment](artifacts/blocksys-strong-evidence-v1/transfer/) | Browse the study protocols, runners and BLS scoring code. The ZIP includes their pinned inputs. |
 | [Replication package (ZIP)](ReAM-replication.zip) | Experimental code, publisher data, recorded field-level decisions, and figure and table scripts. |
 | [Data sources](SOURCES.md) | The original correction notices and version histories from ONS and BLS. |
 

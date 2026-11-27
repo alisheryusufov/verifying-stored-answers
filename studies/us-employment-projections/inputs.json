@@ -1,0 +1,64 @@
+{
+    "files":  [
+                  {
+                      "path":  "artifacts/blocksys-strong-evidence-v1/transfer/bls-employment-correction.xlsx",
+                      "bytes":  121196,
+                      "sha256":  "a754458ce1abfe169d4bb728e69832d7beaae275fc5fc68bea9cf6d8312a9138"
+                  },
+                  {
+                      "path":  "artifacts/blocksys-strong-evidence-v1/transfer/SOURCE.md",
+                      "bytes":  2707,
+                      "sha256":  "955c797a53b1aaa7ac81cce0869a19b7ec82c6a7ed144b2695f4b8c17ecfafd6"
+                  },
+                  {
+                      "path":  "artifacts/standalone-allocation-v1/stage8_store.py",
+                      "bytes":  13352,
+                      "sha256":  "84f71bc8a4e27636b6d47d6a10341c1f0a799ad54fd913e70854bae797e9997c"
+                  },
+                  {
+                      "path":  "artifacts/standalone-allocation-v1/panel_backends.py",
+                      "bytes":  21924,
+                      "sha256":  "99071bea3f74f2bf74ff5f00a34f8dbb2d9293e9effc7ccb1b14e28bcdd344c7"
+                  },
+                  {
+                      "path":  "src/rtm/__init__.py",
+                      "bytes":  391,
+                      "sha256":  "a321e47d1e8370edc6bff00203f8e0e7129af2d72acc9747577a24596654dce7"
+                  },
+                  {
+                      "path":  "src/rtm/_standalone_history.py",
+                      "bytes":  9913,
+                      "sha256":  "184aa0e396595b962a144c64e08d25b44af04850247c4a18bbe45159ada1aef6"
+                  },
+                  {
+                      "path":  "src/rtm/standalone_allocation.py",
+                      "bytes":  21819,
+                      "sha256":  "317cacdc79ce11a13594cddffc01667be20115255a7d218fb247dba0dc2feeae"
+                  },
+                  {
+                      "path":  "src/rtm/shared_correction.py",
+                      "bytes":  28446,
+                      "sha256":  "c53290e88e120a21f5dc6af359bc32273c1a608f4fe57b022535eb7712cf2221"
+                  },
+                  {
+                      "path":  "src/rtm/schema.py",
+                      "bytes":  6892,
+                      "sha256":  "f0df8e1a8ac957aa462c065be96e5f450d1e08a0b9ff4c90b8074ad4d8e35d71"
+                  },
+                  {
+                      "path":  "src/rtm/encoding.py",
+                      "bytes":  2647,
+                      "sha256":  "0d1f665bfa9b609f421bf25c013f49dcde0d6defa02c3a458da00bfa84e7ce73"
+                  },
+                  {
+                      "path":  "src/rtm/journal.py",
+                      "bytes":  12819,
+                      "sha256":  "03a51d3cbf3cd72707f0f7d65be61b672e5f3194a08839af0ae73cd3413a92cf"
+                  },
+                  {
+                      "path":  "src/rtm/model.py",
+                      "bytes":  7074,
+                      "sha256":  "e1a3b30699286573b10c16370c0b6aa451e38cab20d80136868e474809dcd650"
+                  }
+              ]
+}
