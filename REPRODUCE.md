@@ -40,7 +40,7 @@ python figure-source/quarterly_revisions.py --out figures
 python figure-source/occupational_replay.py --records recorded/transfer --figures figures
 ```
 
-Figure 1 reads the actual matched decisions. Figure 2 reads the checked 2017 and 2019 source cells. Figure 3 reads the saved BLS occupation fields and references. PDFs and SVGs for all three are in `figures/`. To repeat the native-XLS extraction for Figure 2, fetch the four original publisher editions, then run the two commands below. Every download must match the official file's archived byte count and SHA-256.
+These commands write all three figures as PDF and SVG files in `figures/`. Figure 1 reads the actual matched decisions. Figure 2 reads the checked 2017 and 2019 source cells. Figure 3 reads the saved BLS occupation fields and references. To repeat the native-XLS extraction for Figure 2, fetch the four original publisher editions, then run the two commands below. Every download must match the official file's archived byte count and SHA-256.
 
 ```sh
 python fetch_ons.py --figure-only
