@@ -1,0 +1,174 @@
+{
+  "files": [
+    {
+      "path": "artifacts/blocksys-matched-v4/experiment/matched.py",
+      "bytes": 7864,
+      "sha256": "204bab8a2bbc4bb111bb670d125122298bd72bba921f84eda3659b5441523504"
+    },
+    {
+      "path": "artifacts/blocksys-matched-v4/fresh/catalogue.json",
+      "bytes": 32499,
+      "sha256": "411bb4e6210028ed378118336a1223a334a5ccef7c6252c0c05fa3145993b5ca"
+    },
+    {
+      "path": "artifacts/blocksys-matched-v4/fresh/catalogue_extract.py",
+      "bytes": 5317,
+      "sha256": "7c90fbd8e7b78ae4ff5849fb3b947462380d38624d8a4699472a825c7451da7c"
+    },
+    {
+      "path": "artifacts/blocksys-matched-v4/fresh/inspect_layout.py",
+      "bytes": 6184,
+      "sha256": "6d5f5673111517e1d95bfeec846458bdc8123857a0a52255faa9899bdc3bd41a"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/acquire.py",
+      "bytes": 8843,
+      "sha256": "f991f0ec0f9a971ea3d6673bc90460a6d4eb13212e7fca86ba3c0b3b7fcae6d8"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/raw/breakdown-v16.xlsx",
+      "bytes": 351859,
+      "sha256": "3d1ce04ececa2aaecec9827b0d2a89c0b00332d526aa70c539f4f19d9b87d20b"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/raw/breakdown-v17.xlsx",
+      "bytes": 354791,
+      "sha256": "d68783307c9e4ef50b7e5936427ca35bafd1b9aec33d1c3d0478357d9c840eb7"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/raw/breakdown-v2.xlsx",
+      "bytes": 275227,
+      "sha256": "d3ff7e9f8e85cb8c4ee4ddf608a235a165aff05a7d4a513940080dab756762a4"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/raw/breakdown-v3.xlsx",
+      "bytes": 275493,
+      "sha256": "e9e32d747cf99ad113a7f13cabe6cd8e7fef7821cc11e33832cc02b73063486d"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/raw/breakdown-v8.xlsx",
+      "bytes": 281191,
+      "sha256": "780e1af5d1ad9b557065efb3797ab115acc2824d220cea1f71f744aaa4bf92b1"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/raw/breakdown-v9.xlsx",
+      "bytes": 283184,
+      "sha256": "321b3291230a7ffdb5f3d24dc020c4f7005f6c5ea6e1fb0ef81e8185508e041a"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/selection.json",
+      "bytes": 8299,
+      "sha256": "969585b5d1c435f3a0e7e6bc165a44c03966bd3fee97ab2300dc6d96c81d3ca4"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/source-metadata/v17-after-c1b1d78a85f5.html",
+      "bytes": 63449,
+      "sha256": "c1b1d78a85f5de06dfaa485639dc458d481aaef714e0068bff654351d1fde75d"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/source-metadata/v17-before-efed322d467c.html",
+      "bytes": 63449,
+      "sha256": "efed322d467c95079b5dbcdeb246ecac16acd2253f67d872abea2ed4a42eeead"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/sources.json",
+      "bytes": 2839,
+      "sha256": "abd9278fc8d619dd3b8ca707a48004ba2ec30ea1ca3efb65a59cb2f4e2cf8753"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/study/freeze.json",
+      "bytes": 305,
+      "sha256": "b040d2197c1b942dac089179bb1c4366301861e6b629e7605e66f4575ad26f02"
+    },
+    {
+      "path": "artifacts/blocksys-policy-holdout-v1/study/predictions-before-acquisition.json",
+      "bytes": 380,
+      "sha256": "b3a9d2a5bbdca76f960cd6b9a05d5be3f4faf54e656943cd943923fd3cdef6c3"
+    },
+    {
+      "path": "artifacts/blocksys-validation-v5/fresh/scheduled-archive.html",
+      "bytes": 63449,
+      "sha256": "540773d4e48251db5404c578ffd575a73de9c1dc3bef4042193fb0648812b87e"
+    },
+    {
+      "path": "artifacts/blocksys-validation-v5/replay/run.py",
+      "bytes": 14281,
+      "sha256": "8ea92b9a3833edfc2f20bcccc8485b7172612267d19a3a4eef45718ed4cd8da3"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/actors.py",
+      "bytes": 5634,
+      "sha256": "2f9f090f04cdb7edaf2fb3d773c6d194085197b5b14145e33c8719f57369ce51"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/common.py",
+      "bytes": 3430,
+      "sha256": "1797553359ed3ab3410861ad97fe7d534003dd3acf5a85c2b3af66e45c2ae4a0"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/oracle.py",
+      "bytes": 1455,
+      "sha256": "ea2ca4bc5cb7aa8184b5dcea724c093f88ec40fb8eee062f24ea797b513b2481"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/run.py",
+      "bytes": 6235,
+      "sha256": "92291c865e4a01a91da7a95113ba87fdd7724a541de5a886d2bbb00dfc7423e2"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/vendor/rtm/__init__.py",
+      "bytes": 391,
+      "sha256": "a321e47d1e8370edc6bff00203f8e0e7129af2d72acc9747577a24596654dce7"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/vendor/rtm/bounded_memory.py",
+      "bytes": 39878,
+      "sha256": "4976ca9a77f6c32a1cd067ef82ad39361ab1c2c79817fb0722843ab101404c0f"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/vendor/rtm/encoding.py",
+      "bytes": 2647,
+      "sha256": "0d1f665bfa9b609f421bf25c013f49dcde0d6defa02c3a458da00bfa84e7ce73"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/vendor/rtm/journal.py",
+      "bytes": 12819,
+      "sha256": "03a51d3cbf3cd72707f0f7d65be61b672e5f3194a08839af0ae73cd3413a92cf"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/vendor/rtm/model.py",
+      "bytes": 7074,
+      "sha256": "e1a3b30699286573b10c16370c0b6aa451e38cab20d80136868e474809dcd650"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/vendor/rtm/partner_trade_memory.py",
+      "bytes": 37559,
+      "sha256": "193df373efc2955eebaa24680a1975a5a1a3d718bb216ef94453c55565f3af81"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/vendor/rtm/reader_only_memory.py",
+      "bytes": 14787,
+      "sha256": "f29ed883880f86fd177cde5ee69e914251f48f842a1ad77b163a4ea1d5cfff84"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/vendor/rtm/scheduling_language.py",
+      "bytes": 10642,
+      "sha256": "604b75430de46e40496381140801f89e0f2c4a8787c802cab4beb6e322edcc35"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/vendor/rtm/schema.py",
+      "bytes": 6892,
+      "sha256": "f0df8e1a8ac957aa462c065be96e5f450d1e08a0b9ff4c90b8074ad4d8e35d71"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/weights/reader-s11-f1.bin",
+      "bytes": 35344,
+      "sha256": "be81fe387e4f83b90e2d656a48eae6669d81df1e170e8cac7aad848d39019ede"
+    },
+    {
+      "path": "artifacts/blocksys-verification-v3/experiment/weights/reader-s11-f1.json",
+      "bytes": 1279,
+      "sha256": "d6a2e22e350a76f87f7029f7f77c142bd94583eddc78dd43dc5c2cb65022cdae"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "selection_sha256": "969585b5d1c435f3a0e7e6bc165a44c03966bd3fee97ab2300dc6d96c81d3ca4",
+  "editions": {
+    "2": {
+      "version": 2,
+      "path": "raw/breakdown-v2.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v2/additionaltradetablesforgdppublication.xlsx",
+      "bytes": 275227,
+      "sha256": "d3ff7e9f8e85cb8c4ee4ddf608a235a165aff05a7d4a513940080dab756762a4",
+      "binding": "archived version"
+    },
+    "3": {
+      "version": 3,
+      "path": "raw/breakdown-v3.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v3/additionaltradetablesforgdppublication.xlsx",
+      "bytes": 275493,
+      "sha256": "e9e32d747cf99ad113a7f13cabe6cd8e7fef7821cc11e33832cc02b73063486d",
+      "binding": "archived version"
+    },
+    "8": {
+      "version": 8,
+      "path": "raw/breakdown-v8.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v8/additionaltradetablesforgdppublication2.xlsx",
+      "bytes": 281191,
+      "sha256": "780e1af5d1ad9b557065efb3797ab115acc2824d220cea1f71f744aaa4bf92b1",
+      "binding": "archived version"
+    },
+    "9": {
+      "version": 9,
+      "path": "raw/breakdown-v9.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v9/additionaltradetablesforgdppublication.xlsx",
+      "bytes": 283184,
+      "sha256": "321b3291230a7ffdb5f3d24dc020c4f7005f6c5ea6e1fb0ef81e8185508e041a",
+      "binding": "archived version"
+    },
+    "16": {
+      "version": 16,
+      "path": "raw/breakdown-v16.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v16/additionaltradetablesforgdppublication.xlsx",
+      "bytes": 351859,
+      "sha256": "3d1ce04ececa2aaecec9827b0d2a89c0b00332d526aa70c539f4f19d9b87d20b",
+      "binding": "archived version"
+    },
+    "17": {
+      "version": 17,
+      "path": "raw/breakdown-v17.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/additionaltradetablesforgdppublication.xlsx",
+      "bytes": 354791,
+      "sha256": "d68783307c9e4ef50b7e5936427ca35bafd1b9aec33d1c3d0478357d9c840eb7",
+      "binding": "dated current",
+      "listing_before": {
+        "path": "source-metadata/v17-before-efed322d467c.html",
+        "sha256": "efed322d467c95079b5dbcdeb246ecac16acd2253f67d872abea2ed4a42eeead"
+      },
+      "listing_after": {
+        "path": "source-metadata/v17-after-c1b1d78a85f5.html",
+        "sha256": "c1b1d78a85f5de06dfaa485639dc458d481aaef714e0068bff654351d1fde75d"
+      }
+    }
+  },
+  "unavailable": {}
+}

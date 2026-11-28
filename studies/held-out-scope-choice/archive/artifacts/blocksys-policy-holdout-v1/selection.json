@@ -1,0 +1,152 @@
+{
+  "dataset": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current",
+  "start_inclusive": "2024-01-01",
+  "end_inclusive": "2026-11-27",
+  "catalogue_sha256": "411bb4e6210028ed378118336a1223a334a5ccef7c6252c0c05fa3145993b5ca",
+  "archive_html_sha256": "540773d4e48251db5404c578ffd575a73de9c1dc3bef4042193fb0648812b87e",
+  "current_on_snapshot": {
+    "version": 17,
+    "date": "2026-09-30",
+    "url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/additionaltradetablesforgdppublication.xlsx"
+  },
+  "prior_numerical_editions": [
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "prior_evidence": [
+    "artifacts/blocksys-final-review-v6/incident/PROTOCOL.md",
+    "artifacts/blocksys-matched-v4/fresh/sources.json",
+    "artifacts/blocksys-validation-v5/fresh/FROZEN-SCHEDULED.md",
+    "artifacts/blocksys-validation-v5/fresh/scheduled-source-2026-03-31.json"
+  ],
+  "frame": [
+    {
+      "date": "2024-03-28",
+      "old_version": 2,
+      "new_version": 3,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v2/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v3/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "selected"
+    },
+    {
+      "date": "2024-06-28",
+      "old_version": 3,
+      "new_version": 4,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v3/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v4/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "previously inspected endpoint"
+    },
+    {
+      "date": "2024-09-30",
+      "old_version": 4,
+      "new_version": 5,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v4/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v5/additionaltradetablesforgdppublicationcopy1.xlsx",
+      "disposition": "previously inspected endpoint"
+    },
+    {
+      "date": "2024-10-01",
+      "old_version": 5,
+      "new_version": 6,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v5/additionaltradetablesforgdppublicationcopy1.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v6/additionaltradetablesforgdppublication91.xlsx",
+      "disposition": "non-scheduled"
+    },
+    {
+      "date": "2024-10-01",
+      "old_version": 6,
+      "new_version": 7,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v6/additionaltradetablesforgdppublication91.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v7/additionaltradetablesforgdppublication2.xlsx",
+      "disposition": "non-scheduled"
+    },
+    {
+      "date": "2024-12-23",
+      "old_version": 7,
+      "new_version": 8,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v7/additionaltradetablesforgdppublication2.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v8/additionaltradetablesforgdppublication2.xlsx",
+      "disposition": "previously inspected endpoint"
+    },
+    {
+      "date": "2025-03-28",
+      "old_version": 8,
+      "new_version": 9,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v8/additionaltradetablesforgdppublication2.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v9/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "selected"
+    },
+    {
+      "date": "2025-06-30",
+      "old_version": 9,
+      "new_version": 10,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v9/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v10/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "previously inspected endpoint"
+    },
+    {
+      "date": "2025-07-08",
+      "old_version": 10,
+      "new_version": 11,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v10/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v11/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "non-scheduled"
+    },
+    {
+      "date": "2025-09-30",
+      "old_version": 11,
+      "new_version": 12,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v11/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v12/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "previously inspected endpoint"
+    },
+    {
+      "date": "2025-10-13",
+      "old_version": 12,
+      "new_version": 13,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v12/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v13/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "non-scheduled"
+    },
+    {
+      "date": "2025-12-22",
+      "old_version": 13,
+      "new_version": 14,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v13/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v14/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "previously inspected endpoint"
+    },
+    {
+      "date": "2026-03-31",
+      "old_version": 14,
+      "new_version": 15,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v14/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v15/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "previously inspected endpoint"
+    },
+    {
+      "date": "2026-06-30",
+      "old_version": 15,
+      "new_version": 16,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v15/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v16/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "previously inspected endpoint"
+    },
+    {
+      "date": "2026-09-30",
+      "old_version": 16,
+      "new_version": 17,
+      "old_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v16/additionaltradetablesforgdppublication.xlsx",
+      "new_url": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/additionaltradetablesforgdppublication.xlsx",
+      "disposition": "selected"
+    }
+  ]
+}

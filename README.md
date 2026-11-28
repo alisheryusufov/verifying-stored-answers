@@ -4,6 +4,8 @@ This repository contains the code, data and results for studies of stored answer
 
 ## Start here
 
+For the three held-out ONS releases, the [study guide](studies/held-out-scope-choice/) links the [protocol](studies/held-out-scope-choice/archive/artifacts/blocksys-policy-holdout-v1/study/PROTOCOL.md), [recorded scope choices](studies/held-out-scope-choice/archive/artifacts/blocksys-policy-holdout-v1/study/predictions-before-acquisition.json), and [dated hash record](studies/held-out-scope-choice/archive/artifacts/blocksys-policy-holdout-v1/study/freeze.json). The guide includes the verification and reproduction commands.
+
 To repeat the occupational reader control, download or clone this repository, install the [study dependencies](studies/occupational-reader-control/README.md), and run this command from the repository root:
 
 ```sh

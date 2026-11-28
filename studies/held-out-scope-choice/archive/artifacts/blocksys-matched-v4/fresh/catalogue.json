@@ -1,0 +1,415 @@
+{
+  "ukea": {
+    "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current",
+    "sha256": "9797852e3df284b5c5799d6ede5d024cc9230f5000fa218ffb30e3dbed3ec023",
+    "updates": [
+      {
+        "date": "22 December 2021 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v29/ukea2021q2table8bopcurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "30 September 2021 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v28/ukea2021q1table8bopcurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "30 June 2021 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v27/ukea2020q4table8bopcurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "31 March 2021 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v26/ukea2020q3table9bopcurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "22 December 2020 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v25/ukea2020q2table9bopcurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "30 September 2020 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v24/ukea2020q1reftable9bopcurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "30 June 2020 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v23/ukea2019q4reftable9bopcurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "31 March 2020 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v22/ukea2019q3reftable9currentandcapitalaccount.xls"
+      },
+      {
+        "date": "19 December 2019 14:13",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v21/ukea2019q2table9currentandcapitalaccountv2.xls"
+      },
+      {
+        "date": "31 October 2019 09:30",
+        "reason": "Correction See correction An error has been identified within the Trade in Services by country split and impacts tables B6, B6A, B6B, B6B_2, B6B_3, B6C, B6C_2, B6C_3 within the ‘UK Economic Accounts: balance of payments - current account’ publication tables as well as the corresponding time series. This was caused by a processing error within Trade and does not affect the whole world totals for Trade and the current account. This error has resulted in the below annual impacts: Trade in services for Russia; exports, imports and balance for 2015 and will indicatively increase by £1.0 billion for exports, £0.3 billion for imports and £0.7 billion for the balance. This will also impact total trade in goods and services and the total current account for Russia. Trade in services for USA, exports and balance for the years 2010 to 2018 and has indicative average change of £0.4 billion per year for exports and balance. This will also impact total trade in goods and services and the total current account for the USA. Trade in services for Hong Kong, exports and balance for 2012 and will indicatively decrease by £0.4 billion for exports and balance. This will also impact total trade in goods and services and the total current account for Hong Kong. Smaller impacts will also be seen for the other countries noted within these tables alongside the EU and EMU within the time period 1999 to 2018 for trade in services, total trade in goods and services and the total current account by country. Total trade in services and all other data in this release is not affected. The data has now been corrected we apologise for the inconvenience.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v20/ukea2019q2reftable9currentandcapitalaccount.xls"
+      },
+      {
+        "date": "30 September 2019 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v19/ukea2019q1reftable9currentandcapitalaccount.xls"
+      },
+      {
+        "date": "28 June 2019 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v18/ukea2018q4reftable9currentandcapitalaccount.xls"
+      },
+      {
+        "date": "29 March 2019 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v17/ukea2018q3reftable9currentandcapitalaccount.xls"
+      },
+      {
+        "date": "8 January 2019 14:55",
+        "reason": "Correction See correction A minor processing error has been identified and corrected in the current account balance as a percentage of GDP data. The error affected 2017 and 2018 quarters up to and including 2018 Q3. The error was due to a processing issue and did not affect the underlying current account balance or GDP estimates or any other outputs within the release.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v16/ukea2018q3reftable9currentandcapitalaccount.xls"
+      },
+      {
+        "date": "20 December 2018 09:19",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v15/ukea2018q2table9currentandcapitalaccount.xls"
+      },
+      {
+        "date": "28 September 2018 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v14/ukea2018q1reftable10ukeacurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "25 July 2018 14:39",
+        "reason": "Correction See correction A minor error has been identified in Switzerland service exports. The error fed through to the below series and affects 2017 (quarters and annual) and Quarter 1 (Jan to Mar) 2018. The error was due to a processing issue and does not affect any other outputs within the release. All affected series have now been corrected. D38G in table B6B, Switzerland services exports, seasonally adjusted, D38F in table B6B, Switzerland goods and services exports, seasonally adjusted, D3N5 in table B6B, Switzerland total credits, seasonally adjusted, D39A in table B6B_3, Switzerland services balances, seasonally adjusted, D399 in table B6B_3, Switzerland goods and services balances, seasonally adjusted, D3N7 in table B6B_3, Switzerland current account balances, seasonally adjusted, FYVU in table B6C, Switzerland services exports, not seasonally adjusted, LGIL in table B6C, Switzerland goods and services exports, not seasonally adjusted, LEOY in table B6C, Switzerland total credits, not seasonally adjusted, GGRO in table B6C_3, Switzerland services balances, not seasonally adjusted, LGMV in table B6C_3, Switzerland goods and services balances, not seasonally adjusted, LEPA in table B6C_3, Switzerland current account balances, not seasonally adjusted.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v13/ukea2018q1reftable10currentandcapitalaccount.xls"
+      },
+      {
+        "date": "29 June 2018 11:52",
+        "reason": "Correction See correction A small error occurred in the UK Economic Accounts time series dataset due to incorrect data being published. We have corrected this error. You can see all previous versions of this data on the previous versions page. We apologise for any inconvenience.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v12/ukea2018q1reftable10currentandcapitalaccount.xls"
+      },
+      {
+        "date": "29 June 2018 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v11/ukea2017q4reftable10bopcurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "29 March 2018 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v10/ukeareftable8acurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "22 December 2017 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v9/ukea2017q2table8acurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "29 September 2017 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v8/ukea2017q1reftable8acurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "30 June 2017 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v7/ukea2016q4reftable8acurrentandcapitalaccount.xls"
+      },
+      {
+        "date": "31 March 2017 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v6/16.02.17ukeacurrentandcapitalaccount2016q3.xls"
+      },
+      {
+        "date": "20 February 2017 14:00",
+        "reason": "Correction See correction The error previously announced regarding the seasonally adjusted component level of imports and balances of trade in services has now been corrected. Table F within the Balance of Payments release and table B3 within the UK Economic Accounts have now been updated, along with their respective time series data between Quarter 1 (Jan to Mar) 2012 and Quarter 4 (Oct to Dec) 2014. We apologise for any inconvenience.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v5/ukea2016q3reftable8abopcurrentandcapitalacc.xls"
+      },
+      {
+        "date": "23 December 2016 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v4/ukeareftable8acurrentandcapitalaccount2809.xls"
+      },
+      {
+        "date": "30 September 2016 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v3/ukeacurrentandcapitalaccount2016q1.xls"
+      },
+      {
+        "date": "30 June 2016 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v2/ukeareftable8acurrentandcapitalaccount2015q4.xls"
+      },
+      {
+        "date": "31 March 2016 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/nationalaccounts/uksectoraccounts/datasets/unitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount/current/previous/v1/ukeareftable8acurrentandcapitalaccount2015q3_tcm77-429220.xls"
+      }
+    ]
+  },
+  "breakdown": {
+    "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current",
+    "sha256": "a697b6b080dc27c8af1a5a24621e0041fd8e5aefcf48b6bfe5166db4318162b5",
+    "updates": [
+      {
+        "date": "30 September 2026 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v16/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "30 June 2026 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v15/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "31 March 2026 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v14/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "22 December 2025 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v13/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "13 October 2025 11:13",
+        "reason": "Correction See correction We have corrected an error in tabs 3-8 of this dataset, affecting only the values for services exports to EU and non-EU in 2024 and 2025. There is no impact on total services export or import values. We apologise for any inconvenience caused.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v12/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "30 September 2025 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v11/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "8 July 2025 13:03",
+        "reason": "Correction See correction We have corrected an error that meant that low level quarterly data within this output were incorrect for the period 1997-2019 for current price (CP) data with annual data unaffected. This does not impact on the total trade aggregate series and has no impact on total GDP. We apologise for any inconvenience caused.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v10/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "30 June 2025 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v9/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "28 March 2025 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v8/additionaltradetablesforgdppublication2.xlsx"
+      },
+      {
+        "date": "23 December 2024 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v7/additionaltradetablesforgdppublication2.xlsx"
+      },
+      {
+        "date": "1 October 2024 15:51",
+        "reason": "Correction See correction We have corrected an error that meant that data within this output were not updated for the period 2020 Q1 to 2022 Q4 for current price (CP) data and the period 1997 Q1 to 2022 Q4 for chained volume measure (CVM) data. This was because of a manual error. We apologise for any inconvenience caused.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v6/additionaltradetablesforgdppublication91.xlsx"
+      },
+      {
+        "date": "1 October 2024 09:10",
+        "reason": "Correction See correction We have corrected an error that meant that data within this output were not updated for the period 2020 Q1 to 2022 Q4 for current price (CP) data and the period 1997 Q1 to 2022 Q4 for chained volume measure (CVM) data. This was because of a manual error. We apologise for any inconvenience caused.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v5/additionaltradetablesforgdppublicationcopy1.xlsx"
+      },
+      {
+        "date": "30 September 2024 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v4/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "28 June 2024 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v3/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "28 March 2024 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v2/additionaltradetablesforgdppublication.xlsx"
+      },
+      {
+        "date": "22 December 2023 07:00",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/economy/grossdomesticproductgdp/datasets/breakdownoftrade/current/previous/v1/additionaltradetablesforgdppublication.xlsx"
+      }
+    ]
+  },
+  "partners": {
+    "url": "https://www.ons.gov.uk/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current",
+    "sha256": "4b82e8024e9cb5d081fa9605e51d68c19d4b3cc30f9d9186387cc31e1aff1a78",
+    "updates": [
+      {
+        "date": "23 October 2026 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v34/tradeinservicesallcountries2026q1.xlsx"
+      },
+      {
+        "date": "24 July 2026 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v33/tradeinservicesallcountries2025q4.xlsx"
+      },
+      {
+        "date": "6 May 2026 14:24",
+        "reason": "Correction See correction An error has been corrected, and this affects: our UK trade in services: service type by partner country, non-seasonally adjusted dataset and our UK trade in services: all countries, non-seasonally adjusted dataset. This occurred because of a processing error that meant incomplete geography data were used to allocate trade in services to countries and regions. We have reviewed our processes and updated them accordingly to mitigate the risk of this reoccurring. All countries and regions for services were affected by this error, for both imports and exports back to Quarter 1 (Jan to Mar) 2024. We apologise for this error.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v32/tradeinservicesallcountries2025q4.xlsx"
+      },
+      {
+        "date": "24 April 2026 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v31/tradeinservicesallcountries2025q3.xlsx"
+      },
+      {
+        "date": "23 January 2026 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v30/tradeinservicesallcountries2025q2final.xlsx"
+      },
+      {
+        "date": "24 October 2025 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v29/tradeinservicesallcountries2025q1.xlsx"
+      },
+      {
+        "date": "25 July 2025 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v28/tradeinservicesallcountries2024q4.xlsx"
+      },
+      {
+        "date": "25 April 2025 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v27/tradeinservicesallcountries2024q3final.xlsx"
+      },
+      {
+        "date": "24 January 2025 12:25",
+        "reason": "Correction See correction Please note that the incorrect dataset was available for download when the July to September 2024 edition of this dataset was initially published at 09:30. This has now been corrected and we apologise for any inconvenience caused.",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v26/tradequarterlyq324nonseasonallyadjustedfinal.xlsx"
+      },
+      {
+        "date": "24 January 2025 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v25/tradeinservicesallcountries2024q2final1.xlsx"
+      },
+      {
+        "date": "25 October 2024 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v24/tradeinservicesallcountries2024q1.xlsx"
+      },
+      {
+        "date": "26 July 2024 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v23/tradeinservicesallcountries2023q4.xlsx"
+      },
+      {
+        "date": "26 April 2024 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v22/tradeinservicesallcountries2023q3.xlsx"
+      },
+      {
+        "date": "26 January 2024 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v21/tradeinservicesallcountries2023q2.xlsx"
+      },
+      {
+        "date": "26 October 2023 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v20/tradeinservicesallcountries2023q1.xlsx"
+      },
+      {
+        "date": "27 July 2023 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v19/tradeinservicesallcountries2022q4.xlsx"
+      },
+      {
+        "date": "27 April 2023 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v18/tradeinservicesallcountries2022q31.xlsx"
+      },
+      {
+        "date": "26 January 2023 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v17/tradeinservicesallcountries2022q22.xlsx"
+      },
+      {
+        "date": "27 October 2022 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v16/tradeinservicesallcountries2022q1.xlsx"
+      },
+      {
+        "date": "27 July 2022 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v15/tradeinservicesallcountries2021q4.xlsx"
+      },
+      {
+        "date": "28 April 2022 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v14/tisallcountrydataset.xlsx"
+      },
+      {
+        "date": "27 January 2022 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v13/tisallcountrydataset.xlsx"
+      },
+      {
+        "date": "26 October 2021 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v12/tisallcountrydataset.xlsx"
+      },
+      {
+        "date": "27 July 2021 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v11/tisallcountrydataset.xlsx"
+      },
+      {
+        "date": "7 May 2021 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v10/tisallcountrydataset.xlsx"
+      },
+      {
+        "date": "5 February 2021 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v9/tradeinservicesbycountry.xlsx"
+      },
+      {
+        "date": "4 November 2020 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v8/tradeinservicesbycountry.xlsx"
+      },
+      {
+        "date": "22 July 2020 11:05",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v7/tradeinservicesbycountry.xlsx"
+      },
+      {
+        "date": "27 April 2020 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v6/tradeinservicesbycountry.xlsx"
+      },
+      {
+        "date": "22 January 2020 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v5/tradeinservicesbycountry.xlsx"
+      },
+      {
+        "date": "23 October 2019 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v4/tradeinservicesbycountry.xlsx"
+      },
+      {
+        "date": "24 July 2019 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v3/tradeinservicesbycountry.xlsx"
+      },
+      {
+        "date": "24 April 2019 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v2/tradeinservicesbycountry.xlsx"
+      },
+      {
+        "date": "23 January 2019 09:30",
+        "reason": "Scheduled update/revision",
+        "superseded": "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/internationaltrade/datasets/uktradeinservicesallcountriesnonseasonallyadjusted/current/previous/v1/tradeinservicesbycountry.xlsx"
+      }
+    ]
+  }
+}

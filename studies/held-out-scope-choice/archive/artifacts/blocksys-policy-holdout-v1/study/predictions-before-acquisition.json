@@ -1,0 +1,23 @@
+[
+  {
+    "release": "2024-03-28",
+    "old": 2,
+    "new": 3,
+    "integer": "full",
+    "dependency_replay": "targeted"
+  },
+  {
+    "release": "2025-03-28",
+    "old": 8,
+    "new": 9,
+    "integer": "full",
+    "dependency_replay": "targeted"
+  },
+  {
+    "release": "2026-09-30",
+    "old": 16,
+    "new": 17,
+    "integer": "full",
+    "dependency_replay": "targeted"
+  }
+]
