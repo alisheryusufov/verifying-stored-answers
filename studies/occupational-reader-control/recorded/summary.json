@@ -1,0 +1,37 @@
+{
+  "absolute_tolerance": "1E-9",
+  "correct_counts": {
+    "full_rank": {
+      "after_display_correct": 16,
+      "after_tolerance_correct": 16,
+      "before_display_correct": 16,
+      "before_tolerance_correct": 16,
+      "historical_display_correct": 16,
+      "historical_tolerance_correct": 16,
+      "original_current_bit_equal": 16
+    },
+    "pooled": {
+      "after_display_correct": 0,
+      "after_tolerance_correct": 0,
+      "before_display_correct": 0,
+      "before_tolerance_correct": 0,
+      "historical_display_correct": 16,
+      "historical_tolerance_correct": 16,
+      "original_current_bit_equal": 16
+    },
+    "sqlite": {
+      "after_display_correct": 16,
+      "after_tolerance_correct": 16,
+      "before_display_correct": 16,
+      "before_tolerance_correct": 16,
+      "historical_display_correct": 16,
+      "historical_tolerance_correct": 16,
+      "original_current_bit_equal": 16
+    }
+  },
+  "event_count": 1,
+  "occupation_count": 16,
+  "publication_tick": "0.1",
+  "revised_occupation_count": 15,
+  "units": "thousand jobs"
+}

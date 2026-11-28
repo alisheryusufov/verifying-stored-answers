@@ -1,0 +1,88 @@
+{
+  "files": [
+    {
+      "archive": "artifacts/blocksys-strong-evidence-v1/transfer/bls-employment-correction.xlsx",
+      "workspace": "artifacts/blocksys-strong-evidence-v1/transfer/bls-employment-correction.xlsx",
+      "bytes": 121196,
+      "sha256": "a754458ce1abfe169d4bb728e69832d7beaae275fc5fc68bea9cf6d8312a9138"
+    },
+    {
+      "archive": "artifacts/blocksys-strong-evidence-v1/transfer/run.py",
+      "workspace": "artifacts/blocksys-strong-evidence-v1/transfer/run.py",
+      "bytes": 7674,
+      "sha256": "2f8ebe4aeab717127b50d635cfc0105f5b4f11ad1a647a555208ce1543f94ae9"
+    },
+    {
+      "archive": "artifacts/blocksys-strong-evidence-v1/transfer/score.py",
+      "workspace": "artifacts/blocksys-strong-evidence-v1/transfer/score.py",
+      "bytes": 4473,
+      "sha256": "c06fd9cdb1cb74ef948162f75f86d931580142c8044b2575526f4d6ed8118890"
+    },
+    {
+      "archive": "artifacts/standalone-allocation-v1/panel_backends.py",
+      "workspace": "artifacts/standalone-allocation-v1/panel_backends.py",
+      "bytes": 21924,
+      "sha256": "99071bea3f74f2bf74ff5f00a34f8dbb2d9293e9effc7ccb1b14e28bcdd344c7"
+    },
+    {
+      "archive": "artifacts/standalone-allocation-v1/stage8_store.py",
+      "workspace": "artifacts/standalone-allocation-v1/stage8_store.py",
+      "bytes": 13352,
+      "sha256": "84f71bc8a4e27636b6d47d6a10341c1f0a799ad54fd913e70854bae797e9997c"
+    },
+    {
+      "archive": "recorded/transfer/candidates.json",
+      "workspace": "artifacts/blocksys-strong-evidence-v1/launcher/runs/transfer-01/output/candidates.json",
+      "bytes": 8886,
+      "sha256": "6afe828ff5d07c1a1808419a186c8d6da2b3391bc9d04fd9f54dc658f63d6eea"
+    },
+    {
+      "archive": "src/rtm/__init__.py",
+      "workspace": "src/rtm/__init__.py",
+      "bytes": 391,
+      "sha256": "a321e47d1e8370edc6bff00203f8e0e7129af2d72acc9747577a24596654dce7"
+    },
+    {
+      "archive": "src/rtm/_standalone_history.py",
+      "workspace": "src/rtm/_standalone_history.py",
+      "bytes": 9913,
+      "sha256": "184aa0e396595b962a144c64e08d25b44af04850247c4a18bbe45159ada1aef6"
+    },
+    {
+      "archive": "src/rtm/encoding.py",
+      "workspace": "src/rtm/encoding.py",
+      "bytes": 2647,
+      "sha256": "0d1f665bfa9b609f421bf25c013f49dcde0d6defa02c3a458da00bfa84e7ce73"
+    },
+    {
+      "archive": "src/rtm/journal.py",
+      "workspace": "src/rtm/journal.py",
+      "bytes": 12819,
+      "sha256": "03a51d3cbf3cd72707f0f7d65be61b672e5f3194a08839af0ae73cd3413a92cf"
+    },
+    {
+      "archive": "src/rtm/model.py",
+      "workspace": "src/rtm/model.py",
+      "bytes": 7074,
+      "sha256": "e1a3b30699286573b10c16370c0b6aa451e38cab20d80136868e474809dcd650"
+    },
+    {
+      "archive": "src/rtm/schema.py",
+      "workspace": "src/rtm/schema.py",
+      "bytes": 6892,
+      "sha256": "f0df8e1a8ac957aa462c065be96e5f450d1e08a0b9ff4c90b8074ad4d8e35d71"
+    },
+    {
+      "archive": "src/rtm/shared_correction.py",
+      "workspace": "src/rtm/shared_correction.py",
+      "bytes": 28446,
+      "sha256": "c53290e88e120a21f5dc6af359bc32273c1a608f4fe57b022535eb7712cf2221"
+    },
+    {
+      "archive": "src/rtm/standalone_allocation.py",
+      "workspace": "src/rtm/standalone_allocation.py",
+      "bytes": 21819,
+      "sha256": "317cacdc79ce11a13594cddffc01667be20115255a7d218fb247dba0dc2feeae"
+    }
+  ]
+}

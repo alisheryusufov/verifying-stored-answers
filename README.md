@@ -2,6 +2,18 @@
 
 This repository contains the code, data and results for studies of stored answers after a publisher corrects its figures. The UK study tests which current and historical trade balances a checker must inspect. The US study tests whether replaying an employment projection can reproduce the same error as the store it checks.
 
+## Start here
+
+To repeat the occupational reader control, download or clone this repository, install the [study dependencies](studies/occupational-reader-control/README.md), and run this command from the repository root:
+
+```sh
+python studies/occupational-reader-control/reproduce.py --out rebuilt-reader-control
+```
+
+The command uses the original BLS workbook and memory implementation in the [replication archive](ReAM-replication.zip). It checks the archive hash, runs the control locally, and compares the resulting field records with the saved outcomes. The original archive is byte-identical to the one at [revision 8b686a2](https://github.com/alisheryusufov/verifying-stored-answers/tree/8b686a266c8d8f8d8cd843a6bbfa8c54c768c73c). The new study includes its [protocol, code and results](studies/occupational-reader-control/) and [figure](figures/occupational-reader-control.pdf).
+
+To check an existing rerun of the original occupational experiment, run `python studies/us-employment-projections/compare_transfer.py --out rebuilt-transfer` from the repository root. It checks the original 72 decisions and 288 field classifications and reports byte agreement separately.
+
 | Read or download | Contents |
 |---|---|
 | [UK trade revisions](studies/uk-trade-revisions/) | Protocol, input records and checker code for four Office for National Statistics corrections. |

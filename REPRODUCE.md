@@ -4,6 +4,10 @@
 
 Browse the [UK trade revisions](studies/uk-trade-revisions/) and [US employment projections](studies/us-employment-projections/) here. The commands below run from the extracted ZIP. They use the original experiment paths recorded in that archive.
 
+The [occupational reader control](studies/occupational-reader-control/) runs from the repository root with `python studies/occupational-reader-control/reproduce.py --out rebuilt-reader-control`. To compare a rerun of the original occupational experiment, run `python studies/us-employment-projections/compare_transfer.py --out rebuilt-transfer` from the repository root. Supply the path to the directory produced by the original transfer command.
+
+The original-study comparator checks the 72 saved decisions and 288 field classifications against the published archive. It also reports file-hash agreement, the number of numerical differences, and the largest raw difference in thousands of jobs. Identical decisions can occur with different raw predictions on another machine. Add `--exact` to require all 20 files to match byte for byte.
+
 This package reproduces the six numerical tables and three figures and provides the code and evidence for the four-notice ONS edition experiment and the BLS occupational-projections experiment. The two experiments use public corrected values in constructed services. The reported errors are errors in those services.
 
 ### Inspect the published results
