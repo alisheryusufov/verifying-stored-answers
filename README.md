@@ -18,6 +18,7 @@ To check an existing rerun of the original occupational experiment, run `python 
 |---|---|
 | [UK trade revisions](studies/uk-trade-revisions/) | Protocol, input records and checker code for four Office for National Statistics corrections. |
 | [US employment projections](studies/us-employment-projections/) | Protocol, input records, checker and scorer for the Bureau of Labor Statistics occupation study. |
+| [US hours worked before and after correction](studies/validation/hours-worked-transitions/) | Paired original and corrected answers for 17 revised quarters and five seeds. Of 85 native-reader pairs, 35 stayed correct, two became correct and 48 stayed wrong. |
 | [Validation studies](studies/validation/) | Paired BLS hours-worked reads, dependency-limited replay and prespecified ONS release comparisons. [Study ZIP](verification-studies.zip) and [portable verifier update](portable-verifier.zip). |
 | [ONS publication incident](studies/publication-incident/) | Archived faulty publication, earlier cross-publication reference, later fix and field-level scoring. [Download the incident ZIP](publication-incident.zip). |
 | [Verification cost (PDF)](figures/verification-cost.pdf) | Current Figure 1: how many answers were inspected and how much work those checks required. [Earlier three-figure sheet](figures/study-figures.pdf). |

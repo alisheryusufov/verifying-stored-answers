@@ -1,5 +1,7 @@
 # Verification studies
 
+The [before-and-after hours-worked analysis](hours-worked-transitions/) scores the archived predictions against the original and corrected BLS cells at each edition's published precision. It includes the paired readings, scoring script and transition counts for the native reader and its controls.
+
 [Download the replication ZIP](../../verification-studies.zip) to inspect the individual predictions, original publisher cells, scope definitions, source code, frozen reader and recorded outcomes. It contains the materials required to rerun each study. The commands below run from the extracted folder.
 
 ```sh

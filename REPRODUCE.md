@@ -2,6 +2,14 @@
 
 ## Replication supplement
 
+From the repository root, use Python 3.11 or later to score the archived hours-worked predictions against each edition of the publisher's table:
+
+```sh
+python studies/validation/hours-worked-transitions/hours_agreement.py --root ReAM-replication.zip --out hours-pairs.csv --summary hours-summary.json
+```
+
+The [hours-worked study](studies/validation/hours-worked-transitions/) includes the recorded CSV, transition counts and scoring convention.
+
 Browse the [UK trade revisions](studies/uk-trade-revisions/) and [US employment projections](studies/us-employment-projections/) here. The commands below run from the extracted ZIP. They use the original experiment paths recorded in that archive.
 
 The [occupational reader control](studies/occupational-reader-control/) runs from the repository root with `python studies/occupational-reader-control/reproduce.py --out rebuilt-reader-control`. To compare a rerun of the original occupational experiment, run `python studies/us-employment-projections/compare_transfer.py --out rebuilt-transfer` from the repository root. Supply the path to the directory produced by the original transfer command.
