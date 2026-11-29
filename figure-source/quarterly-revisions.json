@@ -1,0 +1,117 @@
+{
+  "units": "GBP million",
+  "operation": "revised minus original published balance",
+  "publisher": "Office for National Statistics, United Kingdom Economic Accounts",
+  "panels": [
+    {
+      "notice": "October 2019",
+      "balance_year": 2018,
+      "series": "UK–US services",
+      "ons_series_code": "GGRZ",
+      "editions": [
+        {
+          "version": "v20",
+          "url": "https://www.ons.gov.uk/file?uri=%2Feconomy%2Fnationalaccounts%2Fuksectoraccounts%2Fdatasets%2Funitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount%2Fcurrent%2Fprevious%2Fv20%2Fukea2019q2reftable9currentandcapitalaccount.xls",
+          "sha256": "31af9a7139872114accc75ed375948bef568034e973082afca8448b23e545aec"
+        },
+        {
+          "version": "v21",
+          "url": "https://www.ons.gov.uk/file?uri=%2Feconomy%2Fnationalaccounts%2Fuksectoraccounts%2Fdatasets%2Funitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount%2Fcurrent%2Fprevious%2Fv21%2Fukea2019q2table9currentandcapitalaccountv2.xls",
+          "sha256": "562504b3ad323c259c9d85b7429921ae23a1cce2d7f08da8c53cc0a62509f682"
+        }
+      ],
+      "values": [
+        {
+          "period": "Q1",
+          "cell": "B6C_3!CV31",
+          "old": 7664,
+          "new": 7768,
+          "revision": 104
+        },
+        {
+          "period": "Q2",
+          "cell": "B6C_3!CW31",
+          "old": 7773,
+          "new": 7934,
+          "revision": 161
+        },
+        {
+          "period": "Q3",
+          "cell": "B6C_3!CX31",
+          "old": 7954,
+          "new": 8113,
+          "revision": 159
+        },
+        {
+          "period": "Q4",
+          "cell": "B6C_3!CY31",
+          "old": 9464,
+          "new": 9597,
+          "revision": 133
+        },
+        {
+          "period": "Year",
+          "cell": "B6C_3!W31",
+          "old": 32855,
+          "new": 33412,
+          "revision": 557
+        }
+      ]
+    },
+    {
+      "notice": "February 2017",
+      "balance_year": 2013,
+      "series": "Other business services",
+      "ons_series_code": "FNMZ",
+      "editions": [
+        {
+          "version": "v5",
+          "url": "https://www.ons.gov.uk/file?uri=%2Feconomy%2Fnationalaccounts%2Fuksectoraccounts%2Fdatasets%2Funitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount%2Fcurrent%2Fprevious%2Fv5%2Fukea2016q3reftable8abopcurrentandcapitalacc.xls",
+          "sha256": "b2ca4ebf48c32cbf0aceadd27b2c77df82844bea534c5d6b930e66823e68a8cb"
+        },
+        {
+          "version": "v6",
+          "url": "https://www.ons.gov.uk/file?uri=%2Feconomy%2Fnationalaccounts%2Fuksectoraccounts%2Fdatasets%2Funitedkingdomeconomicaccountsbalanceofpaymentscurrentaccount%2Fcurrent%2Fprevious%2Fv6%2F16.02.17ukeacurrentandcapitalaccount2016q3.xls",
+          "sha256": "ba33bd69bd432ef66f0869ca4747f436bfbdb4de7d5628940d99d6fa44089c00"
+        }
+      ],
+      "values": [
+        {
+          "period": "Q1",
+          "cell": "B3!CI46",
+          "old": 4043,
+          "new": 6303,
+          "revision": 2260
+        },
+        {
+          "period": "Q2",
+          "cell": "B3!CJ46",
+          "old": 5043,
+          "new": 4798,
+          "revision": -245
+        },
+        {
+          "period": "Q3",
+          "cell": "B3!CK46",
+          "old": 8768,
+          "new": 4894,
+          "revision": -3874
+        },
+        {
+          "period": "Q4",
+          "cell": "B3!CL46",
+          "old": 2104,
+          "new": 3963,
+          "revision": 1859
+        },
+        {
+          "period": "Year",
+          "cell": "B3!T46",
+          "old": 19958,
+          "new": 19958,
+          "revision": 0
+        }
+      ]
+    }
+  ]
+}

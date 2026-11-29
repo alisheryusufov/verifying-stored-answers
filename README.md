@@ -12,7 +12,7 @@ To repeat the occupational reader control, download or clone this repository, in
 python studies/occupational-reader-control/reproduce.py --out rebuilt-reader-control
 ```
 
-The command uses the original BLS workbook and memory implementation in the [replication archive](ReAM-replication.zip). It checks the archive hash, runs the control locally, and compares the resulting field records with the saved outcomes. The original archive is byte-identical to the one at [revision 8b686a2](https://github.com/alisheryusufov/verifying-stored-answers/tree/8b686a266c8d8f8d8cd843a6bbfa8c54c768c73c). The new study includes its [protocol, code and results](studies/occupational-reader-control/) and [figure](figures/occupational-reader-control.pdf).
+The command uses the original BLS workbook and memory implementation in the [replication archive](ReAM-replication.zip). It checks the archive hash, runs the control locally, and compares the resulting field records with the saved outcomes. The original archive is byte-identical to the one at [revision 8b686a2](https://github.com/alisheryusufov/verifying-stored-answers/tree/8b686a266c8d8f8d8cd843a6bbfa8c54c768c73c). The new study includes its [protocol, code and results](studies/occupational-reader-control/) and [archived control diagram](figures/occupational-reader-control.pdf).
 
 To check an existing rerun of the original occupational experiment, run `python studies/us-employment-projections/compare_transfer.py --out rebuilt-transfer` from the repository root. It checks the original 72 decisions and 288 field classifications and reports byte agreement separately.
 
@@ -23,7 +23,7 @@ To check an existing rerun of the original occupational experiment, run `python 
 | [US hours worked before and after correction](studies/validation/hours-worked-transitions/) | Paired original and corrected answers for 17 revised quarters and five seeds. Of 85 native-reader pairs, 35 stayed correct, two became correct and 48 stayed wrong. |
 | [Validation studies](studies/validation/) | Paired BLS hours-worked reads, dependency-limited replay and prespecified ONS release comparisons. [Study ZIP](verification-studies.zip) and [portable verifier update](portable-verifier.zip). |
 | [ONS publication incident](studies/publication-incident/) | Archived faulty publication, earlier cross-publication reference, later fix and field-level scoring. [Download the incident ZIP](publication-incident.zip). |
-| [Verification cost (PDF)](figures/verification-cost.pdf) | Current Figure 1: how many answers were inspected and how much work those checks required. [Earlier three-figure sheet](figures/study-figures.pdf). |
+| [Manuscript figures and plotting code](figure-source/) | [Quarterly revisions](figures/quarterly-revisions.pdf), [occupational projections](figures/occupational-replay.pdf) and [verification costs](figures/verification-coverage.pdf), with their plotted input data. |
 | [Results tables](tables/) | Six CSV exports with a guide to the fields, units and examples. |
 | [Replication package (ZIP)](ReAM-replication.zip) | Experimental code, publisher data, recorded field-level decisions, and figure and table scripts. |
 | [Data sources](SOURCES.md) | The original correction notices and version histories from ONS and BLS. |

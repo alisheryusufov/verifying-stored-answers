@@ -1,0 +1,4 @@
+method,occupations,before_wrong,after_wrong
+pooled,16,16,16
+full_rank,16,0,0
+sqlite,16,0,0

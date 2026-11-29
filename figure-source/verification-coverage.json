@@ -1,0 +1,40 @@
+{
+  "source_sha256": {
+    "results/corrections/summary.json": "c555e8c134117861a1888f68ac06f92e4ff4f32961f2b963a556fcec8b14dafb",
+    "results/corrections/2016-07-28-checks.json": "b8a70152dd40c55c1e1bd5f7c73058984a20362f534dd0e66d6d4674f76afb05",
+    "results/fresh/scores.json": "4e4703b1cc3b8844a621baeefd9a974dc7bea04f5fe56febe2021858aac5264f"
+  },
+  "accounting": "stand-alone; fresh verification cache after discovery",
+  "rows": [
+    {
+      "release": "July 2016",
+      "reference": "Integer",
+      "narrow_fields": 5,
+      "current_fields": 1800,
+      "errors_found": 1,
+      "wrong": 1,
+      "narrow_bytes": 23112,
+      "current_bytes": 25920
+    },
+    {
+      "release": "March 2026",
+      "reference": "Integer",
+      "narrow_fields": 30,
+      "current_fields": 150,
+      "errors_found": 6,
+      "wrong": 6,
+      "narrow_bytes": 4464,
+      "current_bytes": 3120
+    },
+    {
+      "release": "March 2026",
+      "reference": "Dependency-limited replay",
+      "narrow_fields": 30,
+      "current_fields": 150,
+      "errors_found": 6,
+      "wrong": 6,
+      "narrow_bytes": 17520,
+      "current_bytes": 68400
+    }
+  ]
+}

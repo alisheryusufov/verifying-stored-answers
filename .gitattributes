@@ -1,2 +1,12 @@
-# Keep the study's recorded SHA-256 digests valid across checkout platforms.
+# Preserve recorded bytes on Windows and Unix checkouts.
 studies/held-out-scope-choice/** -text
+studies/occupational-reader-control/recorded/** text eol=lf
+studies/occupational-reader-control/figure-source/*.csv text eol=lf
+studies/validation/hours-worked-transitions/pairs.csv text eol=lf
+studies/validation/hours-worked-transitions/summary.json text eol=lf
+studies/validation/bls-hours-worked-pairs.csv text eol=lf
+studies/validation/replay-*.csv text eol=lf
+studies/us-employment-projections/inputs.json -text
+tables/*.csv -text
+figure-source/** -text
+figures/*.pdf -text

@@ -67,6 +67,8 @@ def score(locked_path, publisher_dict, forecast):
     require(not explicitly_missing.intersection(published), "Publisher marks a known balance missing")
     require(all(type(value) is int for value in published.values()), "Publisher targets must be integer ticks")
     unexpected = set(published) - promised
+    assessed = promised.intersection(published)
+    missing = promised - assessed
     truth, rows, candidates = {}, [], {}
     for candidate in prediction["candidates"]:
         policy = candidate["policy"]
@@ -75,10 +77,9 @@ def score(locked_path, publisher_dict, forecast):
         answers = candidate["answers"]
         wire = json.dumps(answers, sort_keys=True, separators=(",", ":"), allow_nan=False).encode("utf-8")
         require(hashlib.sha256(wire).hexdigest() == candidate["answers_sha256"], "Candidate hash changed")
-        require(set(answers) == promised, "Candidate fields differ from promised inventory")
-        missing = {field for field in promised if field not in published or answers[field] is None}
-        assessed = promised - missing
-        wrong = {field for field in assessed if rounded_ticks(answers[field], precision) != published[field]}
+        require(set(answers) <= promised, "Candidate returned fields outside the promised inventory")
+        wrong = {field for field in assessed
+                 if answers.get(field) is None or rounded_ticks(answers[field], precision) != published[field]}
         truth[policy] = {"wrong": sorted(wrong), "wrong_current": sorted(wrong & current),
                          "wrong_original": sorted(wrong - current), "missing": sorted(missing),
                          "scored": len(assessed), "unpromised_publisher": sorted(unexpected | (explicitly_missing - promised))}

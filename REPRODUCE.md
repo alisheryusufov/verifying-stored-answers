@@ -46,6 +46,8 @@ Use fresh output directories for each run. The ONS comparison starts from the ar
 
 ### Regenerate the figures
 
+For the manuscript graphics, use the [plotting code and input data](figure-source/). The following commands reproduce the earlier three figures distributed in the original study ZIP.
+
 ```sh
 python figure-source/verification_coverage.py --root . --out figures
 python figure-source/quarterly_revisions.py --out figures
